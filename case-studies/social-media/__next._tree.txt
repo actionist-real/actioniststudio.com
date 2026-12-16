@@ -1,0 +1,12 @@
+:HL["/_next/static/chunks/3nv29brvhgfnt.css","style"]
+:HL["/_next/static/chunks/07lown70zu11-.css","style"]
+:HL["/_next/static/media/inter_latin_wght_normal-s.p.0gsaq8ukbf34m.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/source_serif_4_latin_opsz_italic-s.p.357upjflixf5q.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/source_serif_4_latin_opsz_normal-s.p.34w3mzf0pwje2.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/chunks/39auzzo927hxo.css","style"]
+:HL["/media/social/aiwa/aiwa-social-posts-800.webp","image",{"imageSrcSet":"/media/social/aiwa/aiwa-social-posts-800.webp 800w, /media/social/aiwa/aiwa-social-posts-1600.webp 1600w","imageSizes":"(max-width: 700px) 100vw, 50vw","fetchPriority":"high"}]
+:HL["/media/social/aiwa/a-custom-domain-800.webp","image",{"imageSrcSet":"/media/social/aiwa/a-custom-domain-800.webp 800w, /media/social/aiwa/a-custom-domain-1600.webp 1600w","imageSizes":"(max-width: 700px) 100vw, 50vw","fetchPriority":"high"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":"social-media","h":96,"c":"$Q3"}]]
+1:[["children",{"s":"case-studies","h":64,"c":"$Q2"}]]
+0:{"b":"oA9lcvtYY10aowOPQJXnM","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

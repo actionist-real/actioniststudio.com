@@ -1,0 +1,330 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/1195ko8-y0n39.js"
+4:"/_next/static/chunks/16ax9uko2m3cf.js"
+5:"/_next/static/chunks/3o8gme-sarrhs.js"
+6:"/_next/static/chunks/3bxzisj03lyc_.js"
+7:"/_next/static/chunks/1y6x8nrpcx_4x.js"
+8:I[36852,["$3","$4","$5","$6","$7"],"SiteHeader"]
+9:"/_next/static/chunks/12zzghlqdi8c5.js"
+a:I[39756,["$9"],"default"]
+b:I[37457,["$9"],"default"]
+c:"/_next/static/chunks/1nhn5r6b_7ssl.js"
+d:I[22016,["$3","$4","$5","$6","$7","$c"],""]
+e:"FooterThemeToggle"
+f:I[63006,["$3","$4","$5","$6","$7"],"$e"]
+16:I[79340,["$3","$4","$5","$6","$7","$c"],"DemoFrame"]
+21:"ViewportBoundary"
+22:I[97367,["$9"],"$21"]
+23:"MetadataBoundary"
+24:I[97367,["$9"],"$23"]
+25:"$Sreact.suspense"
+:HL["/_next/static/chunks/10nfeoil67n1y.css","style"]
+11:X
+14:X
+14:C
+15:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","article",null,{"className":"library-item","children":[["$","header",null,{"className":"library-masthead library-masthead--item","children":[["$","div",null,{"className":"library-masthead__intro","children":[["$","nav",null,{"className":"library-crumbs","aria-label":"Breadcrumb","children":[["$","$Ld",null,{"href":"/library","children":"Library"}],["$","span",null,{"aria-hidden":"true","children":"/"}],["$","$Ld",null,{"href":"/library?type=effect","children":"Effects"}]]}],["$","h1",null,{"data-text-reveal":"lines","data-text-reveal-load":"","children":"Ink-to-render reveal"}],["$","p",null,{"children":"A 3D object draws itself in ink, shades in graphite, then turns into the real material. One progress value drives all three phases."}]]}],["$","dl",null,{"className":"library-meta","children":[["$","div",null,{"children":[["$","dt",null,{"children":"Type"}],["$","dd",null,{"children":"Effect"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"Built with"}],["$","dd",null,{"children":"Three.js, React Three Fiber"}]]}],"$undefined",["$","div",null,{"children":[["$","dt",null,{"children":"Published"}],["$","dd",null,{"children":["$","time",null,{"dateTime":"2026-10-09","children":"9 October 2026"}]}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"Access"}],["$","dd",null,{"children":"Free"}]]}]]}]]}],["$","figure",null,{"className":"library-demo","children":[["$","$L16",null,{"slug":"ink-reveal","title":"Ink-to-render reveal, live demo","start":true}],["$","figcaption",null,{"children":[["$","span",null,{"children":"Live demo"}],["$","a",null,{"href":"/demo/ink-reveal","target":"_blank","rel":"noopener","children":"Open on its own ↗"}]]}]]}],"$undefined",false,["$","div",null,{"className":"library-item__body","children":[["$","section",null,{"className":"library-notes","aria-labelledby":"notes-title","children":[["$","h2",null,{"id":"notes-title","className":"section-kicker","children":"How it works"}],["$","ol",null,{"children":[["$","li","Draw: dashed edge lines grow until the outline is complete (progress 0 to 0.34).",{"children":"Draw: dashed edge lines grow until the outline is complete (progress 0 to 0.34)."}],["$","li","Shade: the paper-white surface greys towards graphite (0.30 to 0.66).",{"children":"Shade: the paper-white surface greys towards graphite (0.30 to 0.66)."}],["$","li","Life: the real colour and material arrive while the ink lifts away (0.62 to 1).",{"children":"Life: the real colour and material arrive while the ink lifts away (0.62 to 1)."}],"$L17","$L18","$L19","$L1a"]}]]}],"$L1b"]}],"$undefined","$L1c"]}],["$L1d","$L1e"],"$L1f"]}],"p":"$@20","v":null,"s":"$11"}}]]
+12:[["children",{"s":{"n":"slug","t":"d","k":"ink-reveal","s":[]},"h":131168,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@13","v":"$14","s":"$11"},"c":"$Q15"}]]
+1:[["children",{"s":"library","h":262208,"d":{"r":["$","$2","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/10nfeoil67n1y.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/3bxzisj03lyc_.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/1y6x8nrpcx_4x.js","async":true}]],["$","div",null,{"className":"site-shell library-shell","children":[["$","$L8",null,{}],["$","main",null,{"className":"library","children":[["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}],["$","section",null,{"className":"hire-band","aria-labelledby":"hire-band-title","children":[["$","div",null,{"children":[["$","p",null,{"className":"section-kicker","children":"Made by Abbas Alabura"}],["$","h2",null,{"id":"hire-band-title","data-text-reveal":"lines","children":["Want this level of care",["$","br",null,{}],"in your product?"]}]]}],["$","div",null,{"className":"hire-band__actions","children":[["$","a",null,{"className":"text-link","href":"/#work","children":"See the work"}],["$","a",null,{"className":"keycap ","href":"mailto:abbasalabson@gmail.com","children":[["$","span",null,{"className":"keycap__face","aria-hidden":"true"}],["$","span",null,{"className":"keycap__label","children":["$undefined","Start a project"]}]]}]]}]]}]]}],["$","footer",null,{"className":"library-footer","children":[["$","span",null,{"children":"Abbas Alabura © 2026"}],["$","nav",null,{"aria-label":"Footer","children":[["$","a",null,{"href":"/#work","children":"Work"}],["$","$Ld",null,{"href":"/library","children":"Library"}],null,["$","a",null,{"href":"https://sketchfab.com/3d-models/2021-macbook-pro-14-m1-pro-m1-max-f6b0b940fb6a4286b18a674ef32af2d3","title":"Based on \"2021 Macbook Pro 14\" (M1 Pro / M1 Max)\" by akshatmittal, licensed under CC BY 4.0","rel":"noreferrer","target":"_blank","children":"MacBook model by akshatmittal, CC BY 4.0"}],["$","$Lf",null,{}]]}]]}]]}]]}],"p":"$@10","v":null,"s":"$11"},"c":"$Q12"}]]
+0:{"t":{"t":{"s":"","h":262160,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L22",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L24",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$25",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Ink-to-render reveal | Abbas Alabura"}],["$","meta","1",{"name":"description","content":"A 3D object draws itself in ink, shades in graphite, then turns into the real material. One progress value drives all three phases."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://actioniststudio.com/library/ink-reveal"}],["$","meta","4",{"property":"og:title","content":"Ink-to-render reveal"}],["$","meta","5",{"property":"og:description","content":"A 3D object draws itself in ink, shades in graphite, then turns into the real material. One progress value drives all three phases."}],["$","meta","6",{"property":"og:url","content":"https://actioniststudio.com/library/ink-reveal"}],["$","meta","7",{"property":"og:image","content":"https://actioniststudio.com/library/ink-reveal/og.jpg"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Blocks and a cylinder outlined in ink and shaded in graphite, halfway to their finished colours"}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"Ink-to-render reveal"}],["$","meta","14",{"name":"twitter:description","content":"A 3D object draws itself in ink, shades in graphite, then turns into the real material. One progress value drives all three phases."}],["$","meta","15",{"name":"twitter:image","content":"https://actioniststudio.com/library/ink-reveal/og.jpg"}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@26","v":null,"s":"$11"}},"u":"$@27","b":"oA9lcvtYY10aowOPQJXnM"}
+28:I[24597,["$3","$4","$5","$6","$7","$c"],"CopyButton"]
+2b:I[45966,["$3","$4","$5","$6","$7","$c"],"LibraryCard"]
+2c:I[97367,["$9"],"OutletBoundary"]
+:HL["/_next/static/chunks/2ylunwcq01d0e.css","style"]
+17:["$","li","The phases overlap on purpose, so no frame of the reveal sits still.",{"children":"The phases overlap on purpose, so no frame of the reveal sits still."}]
+18:["$","li","Put RevealMaterial and InkEdges inside any mesh, then drive the progress ref from a timeline, scroll or a slider.",{"children":"Put RevealMaterial and InkEdges inside any mesh, then drive the progress ref from a timeline, scroll or a slider."}]
+19:["$","li","Ink only follows edges where faces meet at more than 18°. Crisp shapes outline fully; very round ones, like DrawnRoundedBox, take the shading with little ink.",{"children":"Ink only follows edges where faces meet at more than 18°. Crisp shapes outline fully; very round ones, like DrawnRoundedBox, take the shading with little ink."}]
+1a:["$","li","Colours come from design tokens through readToken. Swap in your own values.",{"children":"Colours come from design tokens through readToken. Swap in your own values."}]
+29:T106a,import { Edges, RoundedBox } from "@react-three/drei";
+import type { EdgesRef } from "@react-three/drei";
+import { useFrame } from "@react-three/fiber";
+import { useMemo, useRef } from "react";
+import type { MutableRefObject } from "react";
+import * as THREE from "three";
+import { readToken } from "../design/readToken";
+
+/**
+ * Ink-to-render reveal. One progress value (0 → 1) drives three overlapping phases:
+ * draw (dashed ink contours trace the form), shade (paper greys into graphite), life (real material arrives, ink lifts).
+ */
+export type RevealRef = MutableRefObject<number>;
+
+const drawEnd = 0.34;
+const shadeStart = 0.3;
+const shadeEnd = 0.66;
+const lifeStart = 0.62;
+const edgeLength = 14;
+
+export function phaseDraw(value: number) {
+  return THREE.MathUtils.smoothstep(value, 0, drawEnd);
+}
+
+export function phaseShade(value: number) {
+  return THREE.MathUtils.smoothstep(value, shadeStart, shadeEnd);
+}
+
+export function phaseLife(value: number) {
+  return THREE.MathUtils.smoothstep(value, lifeStart, 1);
+}
+
+interface InkPalette {
+  ink: string;
+  paper: string;
+  shade: string;
+  pure: string;
+}
+
+let inkPaletteCache: InkPalette | null = null;
+
+/** Scene colours come from the design-system `--scene-*` tokens. */
+export function inkPalette(): InkPalette {
+  inkPaletteCache ??= {
+    ink: readToken("--scene-metal-ink"),
+    paper: readToken("--scene-paper"),
+    shade: readToken("--scene-shade"),
+    pure: readToken("--scene-pure"),
+  };
+  return inkPaletteCache;
+}
+
+export function InkEdges({ reveal, color }: { reveal: RevealRef; color?: string }) {
+  const ink = color ?? inkPalette().ink;
+  const edges = useRef<EdgesRef>(null);
+  useFrame(() => {
+    const material = edges.current?.material;
+    if (!material || !edges.current) return;
+    const draw = phaseDraw(reveal.current);
+    const life = phaseLife(reveal.current);
+    material.transparent = true;
+    material.dashSize = Math.max(draw * edgeLength, 0.001);
+    material.gapSize = edgeLength;
+    material.opacity = draw * (1 - life);
+    edges.current.visible = material.opacity > 0.02;
+  });
+  return (
+    <Edges
+      ref={edges}
+      threshold={18}
+      color={ink}
+      scale={1.002}
+      lineWidth={1.2}
+      dashed
+      transparent
+      dashSize={0.001}
+      gapSize={edgeLength}
+    />
+  );
+}
+
+export function RevealMaterial({
+  reveal,
+  color,
+  roughness = 0.55,
+  metalness = 0,
+  map = null,
+}: {
+  reveal: RevealRef;
+  color: string;
+  roughness?: number;
+  metalness?: number;
+  map?: THREE.Texture | null;
+}) {
+  const material = useRef<THREE.MeshStandardMaterial>(null);
+  const palette = inkPalette();
+  const target = useMemo(() => new THREE.Color(color), [color]);
+  const paper = useMemo(() => new THREE.Color(palette.paper), [palette.paper]);
+  const graphite = useMemo(() => new THREE.Color(palette.shade), [palette.shade]);
+  const white = useMemo(() => new THREE.Color(palette.pure), [palette.pure]);
+  useFrame(() => {
+    if (!material.current) return;
+    const shade = phaseShade(reveal.current);
+    const life = phaseLife(reveal.current);
+    material.current.color.copy(paper).lerp(graphite, shade * (1 - life) * 0.72);
+    material.current.color.lerp(map ? white : target, life);
+    material.current.map = map && life > 0.04 ? map : null;
+    material.current.roughness = THREE.MathUtils.lerp(0.95, roughness, life);
+    material.current.metalness = metalness * life;
+  });
+  return <meshStandardMaterial ref={material} color={palette.paper} roughness={0.95} />;
+}
+
+export function DrawnRoundedBox({
+  reveal,
+  args,
+  position,
+  rotation,
+  color,
+  radius = 0.08,
+  roughness,
+  metalness,
+  castShadow = true,
+}: {
+  reveal: RevealRef;
+  args: [number, number, number];
+  position: [number, number, number];
+  rotation?: [number, number, number];
+  color: string;
+  radius?: number;
+  roughness?: number;
+  metalness?: number;
+  castShadow?: boolean;
+}) {
+  return (
+    <RoundedBox args={args} radius={radius} smoothness={4} position={position} rotation={rotation} castShadow={castShadow} receiveShadow>
+      <RevealMaterial reveal={reveal} color={color} roughness={roughness} metalness={metalness} />
+      <InkEdges reveal={reveal} />
+    </RoundedBox>
+  );
+}1b:["$","section",null,{"className":"library-source","aria-labelledby":"source-title","children":[["$","h2",null,{"id":"source-title","className":"section-kicker","children":"Source"}],["$","div",null,{"className":"library-install","children":[["$","code",null,{"children":["npm i ","three @react-three/fiber @react-three/drei"]}],["$","$L28",null,{"text":"npm i three @react-three/fiber @react-three/drei"}]]}],[["$","figure","src/components/ink-reveal.tsx",{"className":"code-block","children":[["$","figcaption",null,{"children":[["$","span",null,{"children":"ink-reveal.tsx"}],["$","$L28",null,{"text":"$29"}]]}],"$L2a"]}]]]}]
+1c:["$","section",null,{"className":"library-related","aria-labelledby":"related-title","children":[["$","h2",null,{"id":"related-title","className":"section-kicker","children":"More from the Library"}],["$","ul",null,{"className":"library-grid","children":[["$","li","variable-weight-headline",{"children":["$","$L2b",null,{"item":{"slug":"variable-weight-headline","type":"effect","title":"Variable weight headline","summary":"The headline rises in letter by letter, then each letter thins out as the cursor nears it, on the font's own weight axis","notes":["Built on GSAP SplitText: chars inside masked lines rise from 135% to 0 over one second on expo.out, 0.0175s apart.","After the reveal, each letter's weight eases between 560 and 200 by distance to the pointer, falling off linearly across about three times the font size.","One gsap.quickTo per letter drives a --wght custom property, and a letter only re-tweens when its weight moves by a whole unit.","It needs a variable font with a weight axis. Source Serif 4 Variable runs from 200 to 900, and the optical size axis stays automatic.","Off on touch screens and with reduced motion. Screen readers get the whole sentence."],"stack":["react"],"dependencies":["react","gsap"],"source":["src/components/TextReveal.tsx"],"media":{"alt":"A large serif headline with the letters under the cursor drawn thin and the rest semibold"},"demo":true,"loop":true,"featuredOnWork":true,"published":"2026-10-12","access":"free"}}]}],["$","li","theme-switch",{"children":["$","$L2b",null,{"item":{"slug":"theme-switch","type":"component","title":"No-flash theme switch for Next.js","summary":"Light and dark mode that never flashes the wrong theme on load, remembers the choice and stays in step across tabs","notes":["A tiny inline script in <head> sets data-theme on <html> before the first paint.","Add suppressHydrationWarning to <html>, because that script changes it before React hydrates.","The hook starts from the same value on the server and the client, so there is no hydration mismatch, then reads the real theme on mount.","The choice is saved to localStorage, and a storage listener keeps every open tab in step. Toggle the demo and this page follows.","The switch is a wave from the button you pressed, like Telegram's: a view transition holds a picture of the old theme, and a soft circle grows to Dark or shrinks back to Light. Browsers without view transitions, and reduced motion, just switch.","Blocked storage never breaks switching, and ?capture forces Light for screenshots."],"stack":["next","react"],"source":["src/design/themeInit.ts","src/design/useTheme.ts","src/design/theme-wave.css","src/components/ThemeToggle.tsx"],"media":{"alt":"The same interface card shown in light and dark themes side by side"},"demo":true,"loop":true,"featuredOnWork":true,"published":"2026-10-09","access":"free"}}]}]]}]]}]
+1d:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2ylunwcq01d0e.css","precedence":"next"}]
+1e:["$","script","script-0",{"src":"/_next/static/chunks/1nhn5r6b_7ssl.js","async":true}]
+1f:["$","$L2c",null,{"children":["$","$25",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+27:true
+11:300
+2e:Tb5c3,<pre class="shiki design-tokens" style="background-color:var(--shiki-background);color:var(--shiki-foreground)" tabindex="0"><code><span class="line"><span style="color:var(--shiki-token-keyword)">import</span><span style="color:var(--shiki-foreground)"> { Edges</span><span style="color:var(--shiki-token-punctuation)">,</span><span style="color:var(--shiki-foreground)"> RoundedBox } </span><span style="color:var(--shiki-token-keyword)">from</span><span style="color:var(--shiki-token-string-expression)"> "@react-three/drei"</span><span style="color:var(--shiki-foreground)">;</span></span>
+<span class="line"><span style="color:var(--shiki-token-keyword)">import</span><span style="color:var(--shiki-token-keyword)"> type</span><span style="color:var(--shiki-foreground)"> { EdgesRef } </span><span style="color:var(--shiki-token-keyword)">from</span><span style="color:var(--shiki-token-string-expression)"> "@react-three/drei"</span><span style="color:var(--shiki-foreground)">;</span></span>
+<span class="line"><span style="color:var(--shiki-token-keyword)">import</span><span style="color:var(--shiki-foreground)"> { useFrame } </span><span style="color:var(--shiki-token-keyword)">from</span><span style="color:var(--shiki-token-string-expression)"> "@react-three/fiber"</span><span style="color:var(--shiki-foreground)">;</span></span>
+<span class="line"><span style="color:var(--shiki-token-keyword)">import</span><span style="color:var(--shiki-foreground)"> { useMemo</span><span style="color:var(--shiki-token-punctuation)">,</span><span style="color:var(--shiki-foreground)"> useRef } </span><span style="color:var(--shiki-token-keyword)">from</span><span style="color:var(--shiki-token-string-expression)"> "react"</span><span style="color:var(--shiki-foreground)">;</span></span>
+<span class="line"><span style="color:var(--shiki-token-keyword)">import</span><span style="color:var(--shiki-token-keyword)"> type</span><span style="color:var(--shiki-foreground)"> { MutableRefObject } </span><span style="color:var(--shiki-token-keyword)">from</span><span style="color:var(--shiki-token-string-expression)"> "react"</span><span style="color:var(--shiki-foreground)">;</span></span>
+<span class="line"><span style="color:var(--shiki-token-keyword)">import</span><span style="color:var(--shiki-token-constant)"> *</span><span style="color:var(--shiki-token-keyword)"> as</span><span style="color:var(--shiki-foreground)"> THREE </span><span style="color:var(--shiki-token-keyword)">from</span><span style="color:var(--shiki-token-string-expression)"> "three"</span><span style="color:var(--shiki-foreground)">;</span></span>
+<span class="line"><span style="color:var(--shiki-token-keyword)">import</span><span style="color:var(--shiki-foreground)"> { readToken } </span><span style="color:var(--shiki-token-keyword)">from</span><span style="color:var(--shiki-token-string-expression)"> "../design/readToken"</span><span style="color:var(--shiki-foreground)">;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:var(--shiki-token-comment)">/**</span></span>
+<span class="line"><span style="color:var(--shiki-token-comment)"> * Ink-to-render reveal. One progress value (0 → 1) drives three overlapping phases:</span></span>
+<span class="line"><span style="color:var(--shiki-token-comment)"> * draw (dashed ink contours trace the form), shade (paper greys into graphite), life (real material arrives, ink lifts).</span></span>
+<span class="line"><span style="color:var(--shiki-token-comment)"> */</span></span>
+<span class="line"><span style="color:var(--shiki-token-keyword)">export</span><span style="color:var(--shiki-token-keyword)"> type</span><span style="color:var(--shiki-token-function)"> RevealRef</span><span style="color:var(--shiki-token-keyword)"> =</span><span style="color:var(--shiki-token-function)"> MutableRefObject</span><span style="color:var(--shiki-foreground)">&#x3C;</span><span style="color:var(--shiki-token-constant)">number</span><span style="color:var(--shiki-foreground)">>;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:var(--shiki-token-keyword)">const</span><span style="color:var(--shiki-token-constant)"> drawEnd</span><span style="color:var(--shiki-token-keyword)"> =</span><span style="color:var(--shiki-token-constant)"> 0.34</span><span style="color:var(--shiki-foreground)">;</span></span>
+<span class="line"><span style="color:var(--shiki-token-keyword)">const</span><span style="color:var(--shiki-token-constant)"> shadeStart</span><span style="color:var(--shiki-token-keyword)"> =</span><span style="color:var(--shiki-token-constant)"> 0.3</span><span style="color:var(--shiki-foreground)">;</span></span>
+<span class="line"><span style="color:var(--shiki-token-keyword)">const</span><span style="color:var(--shiki-token-constant)"> shadeEnd</span><span style="color:var(--shiki-token-keyword)"> =</span><span style="color:var(--shiki-token-constant)"> 0.66</span><span style="color:var(--shiki-foreground)">;</span></span>
+<span class="line"><span style="color:var(--shiki-token-keyword)">const</span><span style="color:var(--shiki-token-constant)"> lifeStart</span><span style="color:var(--shiki-token-keyword)"> =</span><span style="color:var(--shiki-token-constant)"> 0.62</span><span style="color:var(--shiki-foreground)">;</span></span>
+<span class="line"><span style="color:var(--shiki-token-keyword)">const</span><span style="color:var(--shiki-token-constant)"> edgeLength</span><span style="color:var(--shiki-token-keyword)"> =</span><span style="color:var(--shiki-token-constant)"> 14</span><span style="color:var(--shiki-foreground)">;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:var(--shiki-token-keyword)">export</span><span style="color:var(--shiki-token-keyword)"> function</span><span style="color:var(--shiki-token-function)"> phaseDraw</span><span style="color:var(--shiki-foreground)">(value</span><span style="color:var(--shiki-token-keyword)">:</span><span style="color:var(--shiki-token-constant)"> number</span><span style="color:var(--shiki-foreground)">) {</span></span>
+<span class="line"><span style="color:var(--shiki-token-keyword)">  return</span><span style="color:var(--shiki-token-constant)"> THREE</span><span style="color:var(--shiki-token-function)">.</span><span style="color:var(--shiki-token-constant)">MathUtils</span><span style="color:var(--shiki-token-function)">.smoothstep</span><span style="color:var(--shiki-foreground)">(value</span><span style="color:var(--shiki-token-punctuation)">,</span><span style="color:var(--shiki-token-constant)"> 0</span><span style="color:var(--shiki-token-punctuation)">,</span><span style="color:var(--shiki-foreground)"> drawEnd);</span></span>
+<span class="line"><span style="color:var(--shiki-foreground)">}</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:var(--shiki-token-keyword)">export</span><span style="color:var(--shiki-token-keyword)"> function</span><span style="color:var(--shiki-token-function)"> phaseShade</span><span style="color:var(--shiki-foreground)">(value</span><span style="color:var(--shiki-token-keyword)">:</span><span style="color:var(--shiki-token-constant)"> number</span><span style="color:var(--shiki-foreground)">) {</span></span>
+<span class="line"><span style="color:var(--shiki-token-keyword)">  return</span><span style="color:var(--shiki-token-constant)"> THREE</span><span style="color:var(--shiki-token-function)">.</span><span style="color:var(--shiki-token-constant)">MathUtils</span><span style="color:var(--shiki-token-function)">.smoothstep</span><span style="color:var(--shiki-foreground)">(value</span><span style="color:var(--shiki-token-punctuation)">,</span><span style="color:var(--shiki-foreground)"> shadeStart</span><span style="color:var(--shiki-token-punctuation)">,</span><span style="color:var(--shiki-foreground)"> shadeEnd);</span></span>
+<span class="line"><span style="color:var(--shiki-foreground)">}</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:var(--shiki-token-keyword)">export</span><span style="color:var(--shiki-token-keyword)"> function</span><span style="color:var(--shiki-token-function)"> phaseLife</span><span style="color:var(--shiki-foreground)">(value</span><span style="color:var(--shiki-token-keyword)">:</span><span style="color:var(--shiki-token-constant)"> number</span><span style="color:var(--shiki-foreground)">) {</span></span>
+<span class="line"><span style="color:var(--shiki-token-keyword)">  return</span><span style="color:var(--shiki-token-constant)"> THREE</span><span style="color:var(--shiki-token-function)">.</span><span style="color:var(--shiki-token-constant)">MathUtils</span><span style="color:var(--shiki-token-function)">.smoothstep</span><span style="color:var(--shiki-foreground)">(value</span><span style="color:var(--shiki-token-punctuation)">,</span><span style="color:var(--shiki-foreground)"> lifeStart</span><span style="color:var(--shiki-token-punctuation)">,</span><span style="color:var(--shiki-token-constant)"> 1</span><span style="color:var(--shiki-foreground)">);</span></span>
+<span class="line"><span style="color:var(--shiki-foreground)">}</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:var(--shiki-token-keyword)">interface</span><span style="color:var(--shiki-token-function)"> InkPalette</span><span style="color:var(--shiki-foreground)"> {</span></span>
+<span class="line"><span style="color:var(--shiki-foreground)">  ink</span><span style="color:var(--shiki-token-keyword)">:</span><span style="color:var(--shiki-token-constant)"> string</span><span style="color:var(--shiki-foreground)">;</span></span>
+<span class="line"><span style="color:var(--shiki-foreground)">  paper</span><span style="color:var(--shiki-token-keyword)">:</span><span style="color:var(--shiki-token-constant)"> string</span><span style="color:var(--shiki-foreground)">;</span></span>
+<span class="line"><span style="color:var(--shiki-foreground)">  shade</span><span style="color:var(--shiki-token-keyword)">:</span><span style="color:var(--shiki-token-constant)"> string</span><span style="color:var(--shiki-foreground)">;</span></span>
+<span class="line"><span style="color:var(--shiki-foreground)">  pure</span><span style="color:var(--shiki-token-keyword)">:</span><span style="color:var(--shiki-token-constant)"> string</span><span style="color:var(--shiki-foreground)">;</span></span>
+<span class="line"><span style="color:var(--shiki-foreground)">}</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:var(--shiki-token-keyword)">let</span><span style="color:var(--shiki-foreground)"> inkPaletteCache</span><span style="color:var(--shiki-token-keyword)">:</span><span style="color:var(--shiki-token-function)"> InkPalette</span><span style="color:var(--shiki-token-keyword)"> |</span><span style="color:var(--shiki-token-constant)"> null</span><span style="color:var(--shiki-token-keyword)"> =</span><span style="color:var(--shiki-token-constant)"> null</span><span style="color:var(--shiki-foreground)">;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:var(--shiki-token-comment)">/** Scene colours come from the design-system `--scene-*` tokens. */</span></span>
+<span class="line"><span style="color:var(--shiki-token-keyword)">export</span><span style="color:var(--shiki-token-keyword)"> function</span><span style="color:var(--shiki-token-function)"> inkPalette</span><span style="color:var(--shiki-foreground)">()</span><span style="color:var(--shiki-token-keyword)">:</span><span style="color:var(--shiki-token-function)"> InkPalette</span><span style="color:var(--shiki-foreground)"> {</span></span>
+<span class="line"><span style="color:var(--shiki-foreground)">  inkPaletteCache </span><span style="color:var(--shiki-token-keyword)">??=</span><span style="color:var(--shiki-foreground)"> {</span></span>
+<span class="line"><span style="color:var(--shiki-foreground)">    ink</span><span style="color:var(--shiki-token-keyword)">:</span><span style="color:var(--shiki-token-function)"> readToken</span><span style="color:var(--shiki-foreground)">(</span><span style="color:var(--shiki-token-string-expression)">"--scene-metal-ink"</span><span style="color:var(--shiki-foreground)">)</span><span style="color:var(--shiki-token-punctuation)">,</span></span>
+<span class="line"><span style="color:var(--shiki-foreground)">    paper</span><span style="color:var(--shiki-token-keyword)">:</span><span style="color:var(--shiki-token-function)"> readToken</span><span style="color:var(--shiki-foreground)">(</span><span style="color:var(--shiki-token-string-expression)">"--scene-paper"</span><span style="color:var(--shiki-foreground)">)</span><span style="color:var(--shiki-token-punctuation)">,</span></span>
+<span class="line"><span style="color:var(--shiki-foreground)">    shade</span><span style="color:var(--shiki-token-keyword)">:</span><span style="color:var(--shiki-token-function)"> readToken</span><span style="color:var(--shiki-foreground)">(</span><span style="color:var(--shiki-token-string-expression)">"--scene-shade"</span><span style="color:var(--shiki-foreground)">)</span><span style="color:var(--shiki-token-punctuation)">,</span></span>
+<span class="line"><span style="color:var(--shiki-foreground)">    pure</span><span style="color:var(--shiki-token-keyword)">:</span><span style="color:var(--shiki-token-function)"> readToken</span><span style="color:var(--shiki-foreground)">(</span><span style="color:var(--shiki-token-string-expression)">"--scene-pure"</span><span style="color:var(--shiki-foreground)">)</span><span style="color:var(--shiki-token-punctuation)">,</span></span>
+<span class="line"><span style="color:var(--shiki-foreground)">  };</span></span>
+<span class="line"><span style="color:var(--shiki-token-keyword)">  return</span><span style="color:var(--shiki-foreground)"> inkPaletteCache;</span></span>
+<span class="line"><span style="color:var(--shiki-foreground)">}</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:var(--shiki-token-keyword)">export</span><span style="color:var(--shiki-token-keyword)"> function</span><span style="color:var(--shiki-token-function)"> InkEdges</span><span style="color:var(--shiki-foreground)">({ reveal</span><span style="color:var(--shiki-token-punctuation)">,</span><span style="color:var(--shiki-foreground)"> color }</span><span style="color:var(--shiki-token-keyword)">:</span><span style="color:var(--shiki-foreground)"> { reveal</span><span style="color:var(--shiki-token-keyword)">:</span><span style="color:var(--shiki-token-function)"> RevealRef</span><span style="color:var(--shiki-foreground)">; color</span><span style="color:var(--shiki-token-keyword)">?:</span><span style="color:var(--shiki-token-constant)"> string</span><span style="color:var(--shiki-foreground)"> }) {</span></span>
+<span class="line"><span style="color:var(--shiki-token-keyword)">  const</span><span style="color:var(--shiki-token-constant)"> ink</span><span style="color:var(--shiki-token-keyword)"> =</span><span style="color:var(--shiki-foreground)"> color </span><span style="color:var(--shiki-token-keyword)">??</span><span style="color:var(--shiki-token-function)"> inkPalette</span><span style="color:var(--shiki-foreground)">().ink;</span></span>
+<span class="line"><span style="color:var(--shiki-token-keyword)">  const</span><span style="color:var(--shiki-token-constant)"> edges</span><span style="color:var(--shiki-token-keyword)"> =</span><span style="color:var(--shiki-token-function)"> useRef</span><span style="color:var(--shiki-foreground)">&#x3C;</span><span style="color:var(--shiki-token-function)">EdgesRef</span><span style="color:var(--shiki-foreground)">>(</span><span style="color:var(--shiki-token-constant)">null</span><span style="color:var(--shiki-foreground)">);</span></span>
+<span class="line"><span style="color:var(--shiki-token-function)">  useFrame</span><span style="color:var(--shiki-foreground)">(() </span><span style="color:var(--shiki-token-keyword)">=></span><span style="color:var(--shiki-foreground)"> {</span></span>
+<span class="line"><span style="color:var(--shiki-token-keyword)">    const</span><span style="color:var(--shiki-token-constant)"> material</span><span style="color:var(--shiki-token-keyword)"> =</span><span style="color:var(--shiki-token-constant)"> edges</span><span style="color:var(--shiki-foreground)">.</span><span style="color:var(--shiki-token-constant)">current</span><span style="color:var(--shiki-foreground)">?.material;</span></span>
+<span class="line"><span style="color:var(--shiki-token-keyword)">    if</span><span style="color:var(--shiki-foreground)"> (</span><span style="color:var(--shiki-token-keyword)">!</span><span style="color:var(--shiki-foreground)">material </span><span style="color:var(--shiki-token-keyword)">||</span><span style="color:var(--shiki-token-keyword)"> !</span><span style="color:var(--shiki-token-constant)">edges</span><span style="color:var(--shiki-foreground)">.current) </span><span style="color:var(--shiki-token-keyword)">return</span><span style="color:var(--shiki-foreground)">;</span></span>
+<span class="line"><span style="color:var(--shiki-token-keyword)">    const</span><span style="color:var(--shiki-token-constant)"> draw</span><span style="color:var(--shiki-token-keyword)"> =</span><span style="color:var(--shiki-token-function)"> phaseDraw</span><span style="color:var(--shiki-foreground)">(</span><span style="color:var(--shiki-token-constant)">reveal</span><span style="color:var(--shiki-foreground)">.current);</span></span>
+<span class="line"><span style="color:var(--shiki-token-keyword)">    const</span><span style="color:var(--shiki-token-constant)"> life</span><span style="color:var(--shiki-token-keyword)"> =</span><span style="color:var(--shiki-token-function)"> phaseLife</span><span style="color:var(--shiki-foreground)">(</span><span style="color:var(--shiki-token-constant)">reveal</span><span style="color:var(--shiki-foreground)">.current);</span></span>
+<span class="line"><span style="color:var(--shiki-token-constant)">    material</span><span style="color:var(--shiki-foreground)">.transparent </span><span style="color:var(--shiki-token-keyword)">=</span><span style="color:var(--shiki-token-constant)"> true</span><span style="color:var(--shiki-foreground)">;</span></span>
+<span class="line"><span style="color:var(--shiki-token-constant)">    material</span><span style="color:var(--shiki-foreground)">.dashSize </span><span style="color:var(--shiki-token-keyword)">=</span><span style="color:var(--shiki-token-constant)"> Math</span><span style="color:var(--shiki-token-function)">.max</span><span style="color:var(--shiki-foreground)">(draw </span><span style="color:var(--shiki-token-keyword)">*</span><span style="color:var(--shiki-foreground)"> edgeLength</span><span style="color:var(--shiki-token-punctuation)">,</span><span style="color:var(--shiki-token-constant)"> 0.001</span><span style="color:var(--shiki-foreground)">);</span></span>
+<span class="line"><span style="color:var(--shiki-token-constant)">    material</span><span style="color:var(--shiki-foreground)">.gapSize </span><span style="color:var(--shiki-token-keyword)">=</span><span style="color:var(--shiki-foreground)"> edgeLength;</span></span>
+<span class="line"><span style="color:var(--shiki-token-constant)">    material</span><span style="color:var(--shiki-foreground)">.opacity </span><span style="color:var(--shiki-token-keyword)">=</span><span style="color:var(--shiki-foreground)"> draw </span><span style="color:var(--shiki-token-keyword)">*</span><span style="color:var(--shiki-foreground)"> (</span><span style="color:var(--shiki-token-constant)">1</span><span style="color:var(--shiki-token-keyword)"> -</span><span style="color:var(--shiki-foreground)"> life);</span></span>
+<span class="line"><span style="color:var(--shiki-token-constant)">    edges</span><span style="color:var(--shiki-foreground)">.</span><span style="color:var(--shiki-token-constant)">current</span><span style="color:var(--shiki-foreground)">.visible </span><span style="color:var(--shiki-token-keyword)">=</span><span style="color:var(--shiki-token-constant)"> material</span><span style="color:var(--shiki-foreground)">.opacity </span><span style="color:var(--shiki-token-keyword)">></span><span style="color:var(--shiki-token-constant)"> 0.02</span><span style="color:var(--shiki-foreground)">;</span></span>
+<span class="line"><span style="color:var(--shiki-foreground)">  });</span></span>
+<span class="line"><span style="color:var(--shiki-token-keyword)">  return</span><span style="color:var(--shiki-foreground)"> (</span></span>
+<span class="line"><span style="color:var(--shiki-foreground)">    &#x3C;</span><span style="color:var(--shiki-token-constant)">Edges</span></span>
+<span class="line"><span style="color:var(--shiki-token-function)">      ref</span><span style="color:var(--shiki-token-keyword)">=</span><span style="color:var(--shiki-foreground)">{edges}</span></span>
+<span class="line"><span style="color:var(--shiki-token-function)">      threshold</span><span style="color:var(--shiki-token-keyword)">=</span><span style="color:var(--shiki-foreground)">{</span><span style="color:var(--shiki-token-constant)">18</span><span style="color:var(--shiki-foreground)">}</span></span>
+<span class="line"><span style="color:var(--shiki-token-function)">      color</span><span style="color:var(--shiki-token-keyword)">=</span><span style="color:var(--shiki-foreground)">{ink}</span></span>
+<span class="line"><span style="color:var(--shiki-token-function)">      scale</span><span style="color:var(--shiki-token-keyword)">=</span><span style="color:var(--shiki-foreground)">{</span><span style="color:var(--shiki-token-constant)">1.002</span><span style="color:var(--shiki-foreground)">}</span></span>
+<span class="line"><span style="color:var(--shiki-token-function)">      lineWidth</span><span style="color:var(--shiki-token-keyword)">=</span><span style="color:var(--shiki-foreground)">{</span><span style="color:var(--shiki-token-constant)">1.2</span><span style="color:var(--shiki-foreground)">}</span></span>
+<span class="line"><span style="color:var(--shiki-token-function)">      dashed</span></span>
+<span class="line"><span style="color:var(--shiki-token-function)">      transparent</span></span>
+<span class="line"><span style="color:var(--shiki-token-function)">      dashSize</span><span style="color:var(--shiki-token-keyword)">=</span><span style="color:var(--shiki-foreground)">{</span><span style="color:var(--shiki-token-constant)">0.001</span><span style="color:var(--shiki-foreground)">}</span></span>
+<span class="line"><span style="color:var(--shiki-token-function)">      gapSize</span><span style="color:var(--shiki-token-keyword)">=</span><span style="color:var(--shiki-foreground)">{edgeLength}</span></span>
+<span class="line"><span style="color:var(--shiki-foreground)">    /></span></span>
+<span class="line"><span style="color:var(--shiki-foreground)">  );</span></span>
+<span class="line"><span style="color:var(--shiki-foreground)">}</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:var(--shiki-token-keyword)">export</span><span style="color:var(--shiki-token-keyword)"> function</span><span style="color:var(--shiki-token-function)"> RevealMaterial</span><span style="color:var(--shiki-foreground)">({</span></span>
+<span class="line"><span style="color:var(--shiki-foreground)">  reveal</span><span style="color:var(--shiki-token-punctuation)">,</span></span>
+<span class="line"><span style="color:var(--shiki-foreground)">  color</span><span style="color:var(--shiki-token-punctuation)">,</span></span>
+<span class="line"><span style="color:var(--shiki-foreground)">  roughness </span><span style="color:var(--shiki-token-keyword)">=</span><span style="color:var(--shiki-token-constant)"> 0.55</span><span style="color:var(--shiki-token-punctuation)">,</span></span>
+<span class="line"><span style="color:var(--shiki-foreground)">  metalness </span><span style="color:var(--shiki-token-keyword)">=</span><span style="color:var(--shiki-token-constant)"> 0</span><span style="color:var(--shiki-token-punctuation)">,</span></span>
+<span class="line"><span style="color:var(--shiki-foreground)">  map </span><span style="color:var(--shiki-token-keyword)">=</span><span style="color:var(--shiki-token-constant)"> null</span><span style="color:var(--shiki-token-punctuation)">,</span></span>
+<span class="line"><span style="color:var(--shiki-foreground)">}</span><span style="color:var(--shiki-token-keyword)">:</span><span style="color:var(--shiki-foreground)"> {</span></span>
+<span class="line"><span style="color:var(--shiki-foreground)">  reveal</span><span style="color:var(--shiki-token-keyword)">:</span><span style="color:var(--shiki-token-function)"> RevealRef</span><span style="color:var(--shiki-foreground)">;</span></span>
+<span class="line"><span style="color:var(--shiki-foreground)">  color</span><span style="color:var(--shiki-token-keyword)">:</span><span style="color:var(--shiki-token-constant)"> string</span><span style="color:var(--shiki-foreground)">;</span></span>
+<span class="line"><span style="color:var(--shiki-foreground)">  roughness</span><span style="color:var(--shiki-token-keyword)">?:</span><span style="color:var(--shiki-token-constant)"> number</span><span style="color:var(--shiki-foreground)">;</span></span>
+<span class="line"><span style="color:var(--shiki-foreground)">  metalness</span><span style="color:var(--shiki-token-keyword)">?:</span><span style="color:var(--shiki-token-constant)"> number</span><span style="color:var(--shiki-foreground)">;</span></span>
+<span class="line"><span style="color:var(--shiki-foreground)">  map</span><span style="color:var(--shiki-token-keyword)">?:</span><span style="color:var(--shiki-token-function)"> THREE</span><span style="color:var(--shiki-foreground)">.</span><span style="color:var(--shiki-token-function)">Texture</span><span style="color:var(--shiki-token-keyword)"> |</span><span style="color:var(--shiki-token-constant)"> null</span><span style="color:var(--shiki-foreground)">;</span></span>
+<span class="line"><span style="color:var(--shiki-foreground)">}) {</span></span>
+<span class="line"><span style="color:var(--shiki-token-keyword)">  const</span><span style="color:var(--shiki-token-constant)"> material</span><span style="color:var(--shiki-token-keyword)"> =</span><span style="color:var(--shiki-token-function)"> useRef</span><span style="color:var(--shiki-foreground)">&#x3C;</span><span style="color:var(--shiki-token-function)">THREE</span><span style="color:var(--shiki-foreground)">.</span><span style="color:var(--shiki-token-function)">MeshStandardMaterial</span><span style="color:var(--shiki-foreground)">>(</span><span style="color:var(--shiki-token-constant)">null</span><span style="color:var(--shiki-foreground)">);</span></span>
+<span class="line"><span style="color:var(--shiki-token-keyword)">  const</span><span style="color:var(--shiki-token-constant)"> palette</span><span style="color:var(--shiki-token-keyword)"> =</span><span style="color:var(--shiki-token-function)"> inkPalette</span><span style="color:var(--shiki-foreground)">();</span></span>
+<span class="line"><span style="color:var(--shiki-token-keyword)">  const</span><span style="color:var(--shiki-token-constant)"> target</span><span style="color:var(--shiki-token-keyword)"> =</span><span style="color:var(--shiki-token-function)"> useMemo</span><span style="color:var(--shiki-foreground)">(() </span><span style="color:var(--shiki-token-keyword)">=></span><span style="color:var(--shiki-token-keyword)"> new</span><span style="color:var(--shiki-token-constant)"> THREE</span><span style="color:var(--shiki-token-function)">.Color</span><span style="color:var(--shiki-foreground)">(color)</span><span style="color:var(--shiki-token-punctuation)">,</span><span style="color:var(--shiki-foreground)"> [color]);</span></span>
+<span class="line"><span style="color:var(--shiki-token-keyword)">  const</span><span style="color:var(--shiki-token-constant)"> paper</span><span style="color:var(--shiki-token-keyword)"> =</span><span style="color:var(--shiki-token-function)"> useMemo</span><span style="color:var(--shiki-foreground)">(() </span><span style="color:var(--shiki-token-keyword)">=></span><span style="color:var(--shiki-token-keyword)"> new</span><span style="color:var(--shiki-token-constant)"> THREE</span><span style="color:var(--shiki-token-function)">.Color</span><span style="color:var(--shiki-foreground)">(</span><span style="color:var(--shiki-token-constant)">palette</span><span style="color:var(--shiki-foreground)">.paper)</span><span style="color:var(--shiki-token-punctuation)">,</span><span style="color:var(--shiki-foreground)"> [</span><span style="color:var(--shiki-token-constant)">palette</span><span style="color:var(--shiki-foreground)">.paper]);</span></span>
+<span class="line"><span style="color:var(--shiki-token-keyword)">  const</span><span style="color:var(--shiki-token-constant)"> graphite</span><span style="color:var(--shiki-token-keyword)"> =</span><span style="color:var(--shiki-token-function)"> useMemo</span><span style="color:var(--shiki-foreground)">(() </span><span style="color:var(--shiki-token-keyword)">=></span><span style="color:var(--shiki-token-keyword)"> new</span><span style="color:var(--shiki-token-constant)"> THREE</span><span style="color:var(--shiki-token-function)">.Color</span><span style="color:var(--shiki-foreground)">(</span><span style="color:var(--shiki-token-constant)">palette</span><span style="color:var(--shiki-foreground)">.shade)</span><span style="color:var(--shiki-token-punctuation)">,</span><span style="color:var(--shiki-foreground)"> [</span><span style="color:var(--shiki-token-constant)">palette</span><span style="color:var(--shiki-foreground)">.shade]);</span></span>
+<span class="line"><span style="color:var(--shiki-token-keyword)">  const</span><span style="color:var(--shiki-token-constant)"> white</span><span style="color:var(--shiki-token-keyword)"> =</span><span style="color:var(--shiki-token-function)"> useMemo</span><span style="color:var(--shiki-foreground)">(() </span><span style="color:var(--shiki-token-keyword)">=></span><span style="color:var(--shiki-token-keyword)"> new</span><span style="color:var(--shiki-token-constant)"> THREE</span><span style="color:var(--shiki-token-function)">.Color</span><span style="color:var(--shiki-foreground)">(</span><span style="color:var(--shiki-token-constant)">palette</span><span style="color:var(--shiki-foreground)">.pure)</span><span style="color:var(--shiki-token-punctuation)">,</span><span style="color:var(--shiki-foreground)"> [</span><span style="color:var(--shiki-token-constant)">palette</span><span style="color:var(--shiki-foreground)">.pure]);</span></span>
+<span class="line"><span style="color:var(--shiki-token-function)">  useFrame</span><span style="color:var(--shiki-foreground)">(() </span><span style="color:var(--shiki-token-keyword)">=></span><span style="color:var(--shiki-foreground)"> {</span></span>
+<span class="line"><span style="color:var(--shiki-token-keyword)">    if</span><span style="color:var(--shiki-foreground)"> (</span><span style="color:var(--shiki-token-keyword)">!</span><span style="color:var(--shiki-token-constant)">material</span><span style="color:var(--shiki-foreground)">.current) </span><span style="color:var(--shiki-token-keyword)">return</span><span style="color:var(--shiki-foreground)">;</span></span>
+<span class="line"><span style="color:var(--shiki-token-keyword)">    const</span><span style="color:var(--shiki-token-constant)"> shade</span><span style="color:var(--shiki-token-keyword)"> =</span><span style="color:var(--shiki-token-function)"> phaseShade</span><span style="color:var(--shiki-foreground)">(</span><span style="color:var(--shiki-token-constant)">reveal</span><span style="color:var(--shiki-foreground)">.current);</span></span>
+<span class="line"><span style="color:var(--shiki-token-keyword)">    const</span><span style="color:var(--shiki-token-constant)"> life</span><span style="color:var(--shiki-token-keyword)"> =</span><span style="color:var(--shiki-token-function)"> phaseLife</span><span style="color:var(--shiki-foreground)">(</span><span style="color:var(--shiki-token-constant)">reveal</span><span style="color:var(--shiki-foreground)">.current);</span></span>
+<span class="line"><span style="color:var(--shiki-token-constant)">    material</span><span style="color:var(--shiki-token-function)">.</span><span style="color:var(--shiki-token-constant)">current</span><span style="color:var(--shiki-token-function)">.</span><span style="color:var(--shiki-token-constant)">color</span><span style="color:var(--shiki-token-function)">.copy</span><span style="color:var(--shiki-foreground)">(paper)</span><span style="color:var(--shiki-token-function)">.lerp</span><span style="color:var(--shiki-foreground)">(graphite</span><span style="color:var(--shiki-token-punctuation)">,</span><span style="color:var(--shiki-foreground)"> shade </span><span style="color:var(--shiki-token-keyword)">*</span><span style="color:var(--shiki-foreground)"> (</span><span style="color:var(--shiki-token-constant)">1</span><span style="color:var(--shiki-token-keyword)"> -</span><span style="color:var(--shiki-foreground)"> life) </span><span style="color:var(--shiki-token-keyword)">*</span><span style="color:var(--shiki-token-constant)"> 0.72</span><span style="color:var(--shiki-foreground)">);</span></span>
+<span class="line"><span style="color:var(--shiki-token-constant)">    material</span><span style="color:var(--shiki-token-function)">.</span><span style="color:var(--shiki-token-constant)">current</span><span style="color:var(--shiki-token-function)">.</span><span style="color:var(--shiki-token-constant)">color</span><span style="color:var(--shiki-token-function)">.lerp</span><span style="color:var(--shiki-foreground)">(map </span><span style="color:var(--shiki-token-keyword)">?</span><span style="color:var(--shiki-foreground)"> white </span><span style="color:var(--shiki-token-keyword)">:</span><span style="color:var(--shiki-foreground)"> target</span><span style="color:var(--shiki-token-punctuation)">,</span><span style="color:var(--shiki-foreground)"> life);</span></span>
+<span class="line"><span style="color:var(--shiki-token-constant)">    material</span><span style="color:var(--shiki-foreground)">.</span><span style="color:var(--shiki-token-constant)">current</span><span style="color:var(--shiki-foreground)">.map </span><span style="color:var(--shiki-token-keyword)">=</span><span style="color:var(--shiki-foreground)"> map </span><span style="color:var(--shiki-token-keyword)">&#x26;&#x26;</span><span style="color:var(--shiki-foreground)"> life </span><span style="color:var(--shiki-token-keyword)">></span><span style="color:var(--shiki-token-constant)"> 0.04</span><span style="color:var(--shiki-token-keyword)"> ?</span><span style="color:var(--shiki-foreground)"> map </span><span style="color:var(--shiki-token-keyword)">:</span><span style="color:var(--shiki-token-constant)"> null</span><span style="color:var(--shiki-foreground)">;</span></span>
+<span class="line"><span style="color:var(--shiki-token-constant)">    material</span><span style="color:var(--shiki-foreground)">.</span><span style="color:var(--shiki-token-constant)">current</span><span style="color:var(--shiki-foreground)">.roughness </span><span style="color:var(--shiki-token-keyword)">=</span><span style="color:var(--shiki-token-constant)"> THREE</span><span style="color:var(--shiki-token-function)">.</span><span style="color:var(--shiki-token-constant)">MathUtils</span><span style="color:var(--shiki-token-function)">.lerp</span><span style="color:var(--shiki-foreground)">(</span><span style="color:var(--shiki-token-constant)">0.95</span><span style="color:var(--shiki-token-punctuation)">,</span><span style="color:var(--shiki-foreground)"> roughness</span><span style="color:var(--shiki-token-punctuation)">,</span><span style="color:var(--shiki-foreground)"> life);</span></span>
+<span class="line"><span style="color:var(--shiki-token-constant)">    material</span><span style="color:var(--shiki-foreground)">.</span><span style="color:var(--shiki-token-constant)">current</span><span style="color:var(--shiki-foreground)">.metalness </span><span style="color:var(--shiki-token-keyword)">=</span><span style="color:var(--shiki-foreground)"> metalness </span><span style="color:var(--shiki-token-keyword)">*</span><span style="color:var(--shiki-foreground)"> life;</span></span>
+<span class="line"><span style="color:var(--shiki-foreground)">  });</span></span>
+<span class="line"><span style="color:var(--shiki-token-keyword)">  return</span><span style="color:var(--shiki-foreground)"> &#x3C;</span><span style="color:var(--shiki-token-constant)">meshStandardMaterial</span><span style="color:var(--shiki-token-function)"> ref</span><span style="color:var(--shiki-token-keyword)">=</span><span style="color:var(--shiki-foreground)">{material} </span><span style="color:var(--shiki-token-function)">color</span><span style="color:var(--shiki-token-keyword)">=</span><span style="color:var(--shiki-foreground)">{</span><span style="color:var(--shiki-token-constant)">palette</span><span style="color:var(--shiki-foreground)">.paper} </span><span style="color:var(--shiki-token-function)">roughness</span><span style="color:var(--shiki-token-keyword)">=</span><span style="color:var(--shiki-foreground)">{</span><span style="color:var(--shiki-token-constant)">0.95</span><span style="color:var(--shiki-foreground)">} />;</span></span>
+<span class="line"><span style="color:var(--shiki-foreground)">}</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:var(--shiki-token-keyword)">export</span><span style="color:var(--shiki-token-keyword)"> function</span><span style="color:var(--shiki-token-function)"> DrawnRoundedBox</span><span style="color:var(--shiki-foreground)">({</span></span>
+<span class="line"><span style="color:var(--shiki-foreground)">  reveal</span><span style="color:var(--shiki-token-punctuation)">,</span></span>
+<span class="line"><span style="color:var(--shiki-foreground)">  args</span><span style="color:var(--shiki-token-punctuation)">,</span></span>
+<span class="line"><span style="color:var(--shiki-foreground)">  position</span><span style="color:var(--shiki-token-punctuation)">,</span></span>
+<span class="line"><span style="color:var(--shiki-foreground)">  rotation</span><span style="color:var(--shiki-token-punctuation)">,</span></span>
+<span class="line"><span style="color:var(--shiki-foreground)">  color</span><span style="color:var(--shiki-token-punctuation)">,</span></span>
+<span class="line"><span style="color:var(--shiki-foreground)">  radius </span><span style="color:var(--shiki-token-keyword)">=</span><span style="color:var(--shiki-token-constant)"> 0.08</span><span style="color:var(--shiki-token-punctuation)">,</span></span>
+<span class="line"><span style="color:var(--shiki-foreground)">  roughness</span><span style="color:var(--shiki-token-punctuation)">,</span></span>
+<span class="line"><span style="color:var(--shiki-foreground)">  metalness</span><span style="color:var(--shiki-token-punctuation)">,</span></span>
+<span class="line"><span style="color:var(--shiki-foreground)">  castShadow </span><span style="color:var(--shiki-token-keyword)">=</span><span style="color:var(--shiki-token-constant)"> true</span><span style="color:var(--shiki-token-punctuation)">,</span></span>
+<span class="line"><span style="color:var(--shiki-foreground)">}</span><span style="color:var(--shiki-token-keyword)">:</span><span style="color:var(--shiki-foreground)"> {</span></span>
+<span class="line"><span style="color:var(--shiki-foreground)">  reveal</span><span style="color:var(--shiki-token-keyword)">:</span><span style="color:var(--shiki-token-function)"> RevealRef</span><span style="color:var(--shiki-foreground)">;</span></span>
+<span class="line"><span style="color:var(--shiki-foreground)">  args</span><span style="color:var(--shiki-token-keyword)">:</span><span style="color:var(--shiki-foreground)"> [</span><span style="color:var(--shiki-token-constant)">number</span><span style="color:var(--shiki-token-punctuation)">,</span><span style="color:var(--shiki-token-constant)"> number</span><span style="color:var(--shiki-token-punctuation)">,</span><span style="color:var(--shiki-token-constant)"> number</span><span style="color:var(--shiki-foreground)">];</span></span>
+<span class="line"><span style="color:var(--shiki-foreground)">  position</span><span style="color:var(--shiki-token-keyword)">:</span><span style="color:var(--shiki-foreground)"> [</span><span style="color:var(--shiki-token-constant)">number</span><span style="color:var(--shiki-token-punctuation)">,</span><span style="color:var(--shiki-token-constant)"> number</span><span style="color:var(--shiki-token-punctuation)">,</span><span style="color:var(--shiki-token-constant)"> number</span><span style="color:var(--shiki-foreground)">];</span></span>
+<span class="line"><span style="color:var(--shiki-foreground)">  rotation</span><span style="color:var(--shiki-token-keyword)">?:</span><span style="color:var(--shiki-foreground)"> [</span><span style="color:var(--shiki-token-constant)">number</span><span style="color:var(--shiki-token-punctuation)">,</span><span style="color:var(--shiki-token-constant)"> number</span><span style="color:var(--shiki-token-punctuation)">,</span><span style="color:var(--shiki-token-constant)"> number</span><span style="color:var(--shiki-foreground)">];</span></span>
+<span class="line"><span style="color:var(--shiki-foreground)">  color</span><span style="color:var(--shiki-token-keyword)">:</span><span style="color:var(--shiki-token-constant)"> string</span><span style="color:var(--shiki-foreground)">;</span></span>
+<span class="line"><span style="color:var(--shiki-foreground)">  radius</span><span style="color:var(--shiki-token-keyword)">?:</span><span style="color:var(--shiki-token-constant)"> number</span><span style="color:var(--shiki-foreground)">;</span></span>
+<span class="line"><span style="color:var(--shiki-foreground)">  roughness</span><span style="color:var(--shiki-token-keyword)">?:</span><span style="color:var(--shiki-token-constant)"> number</span><span style="color:var(--shiki-foreground)">;</span></span>
+<span class="line"><span style="color:var(--shiki-foreground)">  metalness</span><span style="color:var(--shiki-token-keyword)">?:</span><span style="color:var(--shiki-token-constant)"> number</span><span style="color:var(--shiki-foreground)">;</span></span>
+<span class="line"><span style="color:var(--shiki-foreground)">  castShadow</span><span style="color:var(--shiki-token-keyword)">?:</span><span style="color:var(--shiki-token-constant)"> boolean</span><span style="color:var(--shiki-foreground)">;</span></span>
+<span class="line"><span style="color:var(--shiki-foreground)">}) {</span></span>
+<span class="line"><span style="color:var(--shiki-token-keyword)">  return</span><span style="color:var(--shiki-foreground)"> (</span></span>
+<span class="line"><span style="color:var(--shiki-foreground)">    &#x3C;</span><span style="color:var(--shiki-token-constant)">RoundedBox</span><span style="color:var(--shiki-token-function)"> args</span><span style="color:var(--shiki-token-keyword)">=</span><span style="color:var(--shiki-foreground)">{args} </span><span style="color:var(--shiki-token-function)">radius</span><span style="color:var(--shiki-token-keyword)">=</span><span style="color:var(--shiki-foreground)">{radius} </span><span style="color:var(--shiki-token-function)">smoothness</span><span style="color:var(--shiki-token-keyword)">=</span><span style="color:var(--shiki-foreground)">{</span><span style="color:var(--shiki-token-constant)">4</span><span style="color:var(--shiki-foreground)">} </span><span style="color:var(--shiki-token-function)">position</span><span style="color:var(--shiki-token-keyword)">=</span><span style="color:var(--shiki-foreground)">{position} </span><span style="color:var(--shiki-token-function)">rotation</span><span style="color:var(--shiki-token-keyword)">=</span><span style="color:var(--shiki-foreground)">{rotation} </span><span style="color:var(--shiki-token-function)">castShadow</span><span style="color:var(--shiki-token-keyword)">=</span><span style="color:var(--shiki-foreground)">{castShadow} </span><span style="color:var(--shiki-token-function)">receiveShadow</span><span style="color:var(--shiki-foreground)">></span></span>
+<span class="line"><span style="color:var(--shiki-foreground)">      &#x3C;</span><span style="color:var(--shiki-token-constant)">RevealMaterial</span><span style="color:var(--shiki-token-function)"> reveal</span><span style="color:var(--shiki-token-keyword)">=</span><span style="color:var(--shiki-foreground)">{reveal} </span><span style="color:var(--shiki-token-function)">color</span><span style="color:var(--shiki-token-keyword)">=</span><span style="color:var(--shiki-foreground)">{color} </span><span style="color:var(--shiki-token-function)">roughness</span><span style="color:var(--shiki-token-keyword)">=</span><span style="color:var(--shiki-foreground)">{roughness} </span><span style="color:var(--shiki-token-function)">metalness</span><span style="color:var(--shiki-token-keyword)">=</span><span style="color:var(--shiki-foreground)">{metalness} /></span></span>
+<span class="line"><span style="color:var(--shiki-foreground)">      &#x3C;</span><span style="color:var(--shiki-token-constant)">InkEdges</span><span style="color:var(--shiki-token-function)"> reveal</span><span style="color:var(--shiki-token-keyword)">=</span><span style="color:var(--shiki-foreground)">{reveal} /></span></span>
+<span class="line"><span style="color:var(--shiki-foreground)">    &#x3C;/</span><span style="color:var(--shiki-token-constant)">RoundedBox</span><span style="color:var(--shiki-foreground)">></span></span>
+<span class="line"><span style="color:var(--shiki-foreground)">  );</span></span>
+<span class="line"><span style="color:var(--shiki-foreground)">}</span></span></code></pre>2a:["$","div",null,{"className":"code-block__body","dangerouslySetInnerHTML":{"__html":"$2e"}}]
+2d:null
+11:C
+13:"$undefined"
+10:"$undefined"
+26:"$undefined"
+20:"$undefined"
